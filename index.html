@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart PDF Tools – Free Online PDF Utilities</title>
+  <meta name="description" content="Free, privacy-first PDF tools that run entirely in your browser. Merge, split, rotate, delete pages, and convert images to PDF." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- pdf-lib CDN -->
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" onclick="showHome()">
+        <span class="logo-icon">⚡</span>
+        Smart PDF Tools
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#tools" onclick="showHome()">Tools</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HOME PAGE ═══════════════════════ -->
+  <div id="homePage">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <span class="hero-badge">100% Free · No sign-up · Works offline</span>
+        <h1 class="hero-title">Your PDF Toolkit,<br /><span class="gradient-text">Right in the Browser</span></h1>
+        <p class="hero-subtitle">Merge, split, rotate, delete pages, and convert images to PDF — all processed locally on your device. Your files never leave your computer.</p>
+        <a href="#tools" class="btn btn-primary btn-lg">Explore Tools ↓</a>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card fc1"><span>📄</span> PDF Merged</div>
+        <div class="floating-card fc2"><span>✂️</span> Pages Split</div>
+        <div class="floating-card fc3"><span>🔄</span> Rotated 90°</div>
+        <div class="floating-card fc4"><span>🖼️</span> Image → PDF</div>
+      </div>
+    </section>
+
+    <!-- TOOLS GRID -->
+    <section class="tools-section" id="tools">
+      <div class="section-container">
+        <h2 class="section-title">All PDF Tools</h2>
+        <p class="section-subtitle">Pick a tool and get started instantly — no account, no watermarks, no limits.</p>
+        <div class="tools-grid">
+
+          <div class="tool-card" onclick="openTool('merge')">
+            <div class="tool-icon merge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6H5a2 2 0 00-2 2v9a2 2 0 002 2h9a2 2 0 002-2v-3"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
+            </div>
+            <h3>Merge PDF</h3>
+            <p>Combine multiple PDF files into one single document in any order you choose.</p>
+            <span class="tool-cta">Use Tool →</span>
+          </div>
+
+          <div class="tool-card" onclick="openTool('split')">
+            <div class="tool-icon split-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            </div>
+            <h3>Split PDF</h3>
+            <p>Extract specific pages or page ranges from a PDF into a new file.</p>
+            <span class="tool-cta">Use Tool →</span>
+          </div>
+
+          <div class="tool-card" onclick="openTool('image2pdf')">
+            <div class="tool-icon img-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3>Image to PDF</h3>
+            <p>Convert one or more JPG / PNG images into a single PDF document.</p>
+            <span class="tool-cta">Use Tool →</span>
+          </div>
+
+          <div class="tool-card" onclick="openTool('rotate')">
+            <div class="tool-icon rotate-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+            </div>
+            <h3>Rotate PDF</h3>
+            <p>Rotate individual pages or all pages in a PDF by 90°, 180°, or 270°.</p>
+            <span class="tool-cta">Use Tool →</span>
+          </div>
+
+          <div class="tool-card" onclick="openTool('delete')">
+            <div class="tool-icon delete-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/></svg>
+            </div>
+            <h3>Delete Pages</h3>
+            <p>Remove unwanted pages from a PDF and download the cleaned-up result.</p>
+            <span class="tool-cta">Use Tool →</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-section" id="features">
+      <div class="section-container">
+        <h2 class="section-title">Why Smart PDF Tools?</h2>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">🔒</div>
+            <h4>100% Private</h4>
+            <p>All processing happens in your browser. Your files are never uploaded to any server.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <h4>Instant & Fast</h4>
+            <p>No server round-trips means your PDFs are processed in seconds.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🆓</div>
+            <h4>Completely Free</h4>
+            <p>No subscriptions, no sign-ups, no watermarks, no hidden fees — ever.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <h4>Works Everywhere</h4>
+            <p>Fully responsive on desktop, tablet, and mobile. Any modern browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY NOTICE -->
+    <section class="privacy-section" id="privacy">
+      <div class="section-container">
+        <div class="privacy-card">
+          <span class="privacy-shield">🛡️</span>
+          <h2>Privacy Notice</h2>
+          <p>Smart PDF Tools is designed with your privacy as the top priority. <strong>All PDF and image processing happens entirely within your web browser</strong> using JavaScript — no file is ever transmitted to, stored on, or processed by any external server. We do not collect, log, or analyse your documents in any way. The website loads the open-source <a href="https://pdf-lib.js.org/" target="_blank" rel="noopener">pdf-lib</a> library from a public CDN; after the page is loaded you can use it offline. No analytics, no cookies, no tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="section-container">
+        <p>© 2025 Smart PDF Tools · Built with <a href="https://pdf-lib.js.org/" target="_blank" rel="noopener">pdf-lib</a> · Your files stay on your device</p>
+      </div>
+    </footer>
+
+  </div><!-- /#homePage -->
+
+  <!-- ═══════════════════════ TOOL PAGE ═══════════════════════ -->
+  <div id="toolPage" class="tool-page hidden">
+    <div class="tool-page-header">
+      <button class="back-btn" onclick="showHome()">← Back to Tools</button>
+      <h2 id="toolPageTitle"></h2>
+    </div>
+    <div class="tool-page-body" id="toolPageBody"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
